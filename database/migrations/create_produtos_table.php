@@ -12,7 +12,8 @@ return new class extends Migration {
             $table->id();
             $table->string('nome', 100);
             $table->decimal('preco', 10, 2);
-            $table->id('quantidade')->default(10);
+            $table->integer('quantidade')->default(10);
+            $tablr->timestamps();
         });
     }
 
