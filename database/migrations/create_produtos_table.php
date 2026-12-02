@@ -8,10 +8,16 @@ return new class extends Migration {
 
     public function up(): void {
 
+        Schema::create('produtos', function (Blueprint $table){
+            $table->id();
+            $table->string('nome', 100);
+            $table->decimal('preco', 10, 2);
+            $table->id('quantidade');
+        });
     }
 
     public function down(): void {
-
+        Schema::dropIfExists('produtos')
     }
 
 };
