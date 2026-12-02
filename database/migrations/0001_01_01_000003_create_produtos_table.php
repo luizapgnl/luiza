@@ -13,7 +13,7 @@ return new class extends Migration {
             $table->string('nome', 100);
             $table->decimal('preco', 10, 2);
             $table->integer('quantidade')->default(10);
-            $tablr->timestamps();
+            $table->timestamps();
         });
     }
 
